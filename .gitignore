@@ -1,0 +1,25 @@
+# ============================================
+# 1. Credenciais e configuração local
+#    Nunca podem ir para o GitHub (repositório público)
+# ============================================
+.env
+*key*.json
+credentials*.json
+service-account*.json
+
+# ============================================
+# 2. Dados
+#    Os dados moram no bucket do Cloud Storage, não no Git
+# ============================================
+data/
+*.parquet
+*.csv
+
+# ============================================
+# 3. Arquivos que o Python gera sozinho
+# ============================================
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
