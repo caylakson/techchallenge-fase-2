@@ -27,13 +27,24 @@ BUCKET = _obrigatoria("GCS_BUCKET")
 
 SOURCE_DATASET = "basedosdados.br_inep_avaliacao_alfabetizacao"
 
-# As 7 tabelas da fonte: as 6 entidades exigidas pelo desafio + o dicionário
-TABELAS_FONTE = [
-    "uf",
-    "municipio",
-    "alunos",
-    "meta_alfabetizacao_brasil",
-    "meta_alfabetizacao_uf",
-    "meta_alfabetizacao_municipio",
-    "dicionario",
-]
+# Tabelas ingeridas: nome na Bronze -> tabela completa de origem.
+# São as 6 entidades exigidas pelo desafio, o dicionário e o diretório de
+# municípios (nome, UF e região, que o dataset do desafio não traz).
+TABELAS_FONTE = {
+    nome: f"{SOURCE_DATASET}.{nome}"
+    for nome in (
+        "uf",
+        "municipio",
+        "alunos",
+        "meta_alfabetizacao_brasil",
+        "meta_alfabetizacao_uf",
+        "meta_alfabetizacao_municipio",
+        "dicionario",
+    )
+}
+TABELAS_FONTE["diretorio_municipio"] = "basedosdados.br_bd_diretorios_brasil.municipio"
+
+# Tabelas em que não lemos todas as colunas (o padrão é "*")
+COLUNAS = {
+    "diretorio_municipio": "id_municipio, nome, id_uf, sigla_uf, nome_uf, nome_regiao",
+}

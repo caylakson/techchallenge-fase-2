@@ -1,0 +1,81 @@
+
+$ python3 --version
+Python 3.13.17
+
+$ python3 -m venv .venv
+
+$ pip install -q -r requirements-dev.txt
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+
+$ python -m pytest -q -p no:warnings
+.................                                                        [100%]
+17 passed in 1.27s
+
+$ cp .env.example .env
+
+$ bash scripts/criar_infra.sh
+Ativando as APIs...
+Operation "operations/acat.p2-296825172057-2885105e-e34c-4e7c-978f-cdcdbba2d443" finished successfully.
+Bucket gs://advance-lacing-516409-b8-lake já existe.
+Infraestrutura pronta.
+
+$ python -m src.bronze.ingest_batch
+[bronze] execução 20261227T013029Z
+[bronze] uf: 80 linhas na origem | 0.0 MB | job 0f2ebdba-0279-464b-aa1c-0a3ecd349775
+[bronze] municipio: 36,411 linhas na origem | 3.2 MB | job 699a6f90-c38f-40b0-a13e-d25e5e092dcc
+[bronze] alunos: 6,090,791 linhas na origem | 423.4 MB | job 21404541-56d6-4f63-a71e-dcb74bc3b230
+[bronze] meta_alfabetizacao_brasil: 3 linhas na origem | 0.0 MB | job 16f2a70a-e9e5-41fc-bdd8-3aaddcc5c8ec
+[bronze] meta_alfabetizacao_uf: 81 linhas na origem | 0.0 MB | job 3feb2535-4100-41cc-9fd4-45b5ccb5b246
+[bronze] meta_alfabetizacao_municipio: 10,704 linhas na origem | 1.2 MB | job 1b5c4bf0-d03b-4832-89b1-54099b93270b
+[bronze] dicionario: 27 linhas na origem | 0.0 MB | job 8ca9e55e-ba14-43ab-ac3c-8d7bdfd0e94c
+[bronze] diretorio_municipio: 5,571 linhas na origem | 0.3 MB | job ade035c3-0efb-44b3-b13a-b40951892ca9
+[bronze] exportadas 8 tabelas, 428.1 MB lidos
+[bronze] próximo passo: python -m src.bronze.validar
+
+$ python -m src.bronze.criar_tabelas_externas
+[bronze] dataset advance-lacing-516409-b8.bronze: criando se não existir...
+[bronze] uf: tabela externa criada | job f78add09-91cc-42a4-b146-74a972ef92d4
+[bronze] municipio: tabela externa criada | job 9b791e23-a9af-44b2-80c8-fc76b9d5cc8e
+[bronze] alunos: tabela externa criada | job eb5c884d-1641-4732-a1d2-592593a6309d
+[bronze] meta_alfabetizacao_brasil: tabela externa criada | job de16dc6e-de3e-4eac-bb14-5777a622d511
+[bronze] meta_alfabetizacao_uf: tabela externa criada | job f4220d5d-806f-424e-9724-329bac442dd6
+[bronze] meta_alfabetizacao_municipio: tabela externa criada | job 993bb672-a0aa-4ed5-b05f-354533015bd4
+[bronze] dicionario: tabela externa criada | job 1f7a4a7f-acf3-49c8-a040-40149f42b7da
+[bronze] diretorio_municipio: tabela externa criada | job 29665f44-eb75-4994-b00e-d9921abecd1e
+[bronze] 8 tabelas externas prontas.
+
+$ python -m src.bronze.validar
+[bronze] dicionario: origem 27 | arquivos 27
+[bronze] meta_alfabetizacao_municipio: origem 10,704 | arquivos 10,704
+[bronze] meta_alfabetizacao_uf: origem 81 | arquivos 81
+[bronze] diretorio_municipio: origem 5,571 | arquivos 5,571
+[bronze] alunos: origem 6,090,791 | arquivos 6,090,791
+[bronze] uf: origem 80 | arquivos 80
+[bronze] meta_alfabetizacao_brasil: origem 3 | arquivos 3
+[bronze] municipio: origem 36,411 | arquivos 36,411
+[bronze] execução 20261227T013029Z COMPLETA
+
+$ python -m src.silver.transformar
+[silver] indicador_uf: 80 linhas no staging
+[silver] indicador_brasil: 3 linhas no staging
+[silver] alunos_quarentena: 628 linhas no staging
+[silver] qualidade aprovada (74 verificações)
+[silver] dicionario: publicada
+[silver] municipio_ref: publicada
+[silver] metas: publicada
+[silver] alunos: publicada
+[silver] indicador_municipio: publicada
+[silver] indicador_uf: publicada
+[silver] indicador_brasil: publicada
+[silver] alunos_quarentena: publicada
+
+$ python -m src.silver.transformar --simular-falha
+[silver] SIMULAÇÃO: 5 linhas duplicadas em indicador_uf
+src.quality.regras.QualidadeReprovada: indicador_uf.chave_unica_e_preenchida=5.0 (limiar 0); indicador_uf.linhas_preservadas=5.0 (limiar 0)
+falhou como esperado
+
+$ python -m pytest -q -p no:warnings
+.................                                                        [100%]
+17 passed in 0.18s

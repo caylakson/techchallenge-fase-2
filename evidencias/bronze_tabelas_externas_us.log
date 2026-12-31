@@ -1,0 +1,10 @@
+[bronze] dataset advance-lacing-516409-b8.bronze: criando se não existir...
+[bronze] uf: tabela externa criada | job c9d57e8f-4202-4168-b9cc-f780d2becf9c
+[bronze] municipio: tabela externa criada | job 3024b314-5383-4ad1-b64d-5dd939362acb
+[bronze] alunos: tabela externa criada | job 3f4409a2-331c-4c3d-89ea-22f7b4d84891
+[bronze] meta_alfabetizacao_brasil: tabela externa criada | job 3c463b09-fe03-43a6-89b1-7ebaf39f76da
+[bronze] meta_alfabetizacao_uf: tabela externa criada | job ec5d5c35-8f6e-4591-ae3a-262f40ed8cca
+[bronze] meta_alfabetizacao_municipio: tabela externa criada | job 097fa98b-c1c3-49ff-94dc-d632294199f1
+[bronze] dicionario: tabela externa criada | job 21beae4e-e1ff-47cb-98fb-0493391214c3
+[bronze] diretorio_municipio: tabela externa criada | job 0585cf27-52f6-45b9-a477-435860062db7
+[bronze] 8 tabelas externas prontas.

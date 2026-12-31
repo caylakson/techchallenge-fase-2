@@ -1,0 +1,153 @@
+
+## dicionario
+   {'id_tabela': 'alunos', 'nome_coluna': 'alfabetizado', 'chave': '0', 'cobertura_temporal': '(1)', 'valor': 'Não'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'alfabetizado', 'chave': '1', 'cobertura_temporal': '(1)', 'valor': 'Sim'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'preenchimento_caderno', 'chave': '0', 'cobertura_temporal': '(1)', 'valor': 'Prova não preenchida'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'preenchimento_caderno', 'chave': '1', 'cobertura_temporal': '(1)', 'valor': 'Prova preenchida'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'presenca', 'chave': '0', 'cobertura_temporal': '(1)', 'valor': 'Ausente'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'presenca', 'chave': '1', 'cobertura_temporal': '(1)', 'valor': 'Presente'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'rede', 'chave': '1', 'cobertura_temporal': '(1)', 'valor': 'Federal'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'rede', 'chave': '2', 'cobertura_temporal': '(1)', 'valor': 'Estadual'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'rede', 'chave': '3', 'cobertura_temporal': '(1)', 'valor': 'Municipal'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'rede', 'chave': '4', 'cobertura_temporal': '(1)', 'valor': 'Privada'}
+   {'id_tabela': 'alunos', 'nome_coluna': 'serie', 'chave': '2', 'cobertura_temporal': '(1)', 'valor': '2° ano do Ensino Fundamental'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '0', 'cobertura_temporal': '(1)', 'valor': 'Total (Federal, Estadual, Municipal e Privada)'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '1', 'cobertura_temporal': '(1)', 'valor': 'Federal'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '2', 'cobertura_temporal': '(1)', 'valor': 'Estadual'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '3', 'cobertura_temporal': '(1)', 'valor': 'Municipal'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '4', 'cobertura_temporal': '(1)', 'valor': 'Privada'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '5', 'cobertura_temporal': '(1)', 'valor': 'Pública (Estadual e Municipal)'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'rede', 'chave': '6', 'cobertura_temporal': '(1)', 'valor': 'Pública (Federal, Estadual e Municipal)'}
+   {'id_tabela': 'municipio', 'nome_coluna': 'serie', 'chave': '2', 'cobertura_temporal': '(1)', 'valor': '2° ano do Ensino Fundamental'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '0', 'cobertura_temporal': '(1)', 'valor': 'Total (Federal, Estadual, Municipal e Privada)'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '1', 'cobertura_temporal': '(1)', 'valor': 'Federal'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '2', 'cobertura_temporal': '(1)', 'valor': 'Estadual'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '3', 'cobertura_temporal': '(1)', 'valor': 'Municipal'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '4', 'cobertura_temporal': '(1)', 'valor': 'Privada'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '5', 'cobertura_temporal': '(1)', 'valor': 'Pública (Estadual e Municipal)'}
+   {'id_tabela': 'uf', 'nome_coluna': 'rede', 'chave': '6', 'cobertura_temporal': '(1)', 'valor': 'Pública (Federal, Estadual e Municipal)'}
+   {'id_tabela': 'uf', 'nome_coluna': 'serie', 'chave': '2', 'cobertura_temporal': '(1)', 'valor': '2° ano do Ensino Fundamental'}
+
+## uf: ano/serie/rede
+   {'ano': 2025, 'serie': '2', 'rede': '0', 'n': 1, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '2', 'n': 26, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '3', 'n': 26, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '5', 'n': 27, 'taxa_nula': 0}
+
+## municipio: ano/serie/rede
+   {'ano': 2023, 'serie': '2', 'rede': '2', 'n': 1149, 'taxa_nula': 0}
+   {'ano': 2023, 'serie': '2', 'rede': '3', 'n': 5448, 'taxa_nula': 0}
+   {'ano': 2023, 'serie': '2', 'rede': '5', 'n': 4950, 'taxa_nula': 0}
+   {'ano': 2024, 'serie': '2', 'rede': '0', 'n': 398, 'taxa_nula': 0}
+   {'ano': 2024, 'serie': '2', 'rede': '2', 'n': 1086, 'taxa_nula': 0}
+   {'ano': 2024, 'serie': '2', 'rede': '3', 'n': 5448, 'taxa_nula': 0}
+   {'ano': 2024, 'serie': '2', 'rede': '5', 'n': 5516, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '0', 'n': 294, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '2', 'n': 1069, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '3', 'n': 5500, 'taxa_nula': 0}
+   {'ano': 2025, 'serie': '2', 'rede': '5', 'n': 5553, 'taxa_nula': 0}
+
+## meta_brasil: ano/rede
+   {'ano': 2023, 'rede': 'Pública', 'n': 1, 'sem_2030': 0, 'taxa_nula': 0}
+   {'ano': 2024, 'rede': 'Pública', 'n': 1, 'sem_2030': 0, 'taxa_nula': 0}
+   {'ano': 2025, 'rede': 'Pública', 'n': 1, 'sem_2030': 0, 'taxa_nula': 0}
+
+## meta_uf: ano/rede
+   {'ano': 2023, 'rede': 'Pública', 'n': 27, 'sem_2030': 1, 'taxa_nula': 3}
+   {'ano': 2024, 'rede': 'Pública', 'n': 27, 'sem_2030': 1, 'taxa_nula': 1}
+   {'ano': 2025, 'rede': 'Pública', 'n': 27, 'sem_2030': 0, 'taxa_nula': 0}
+
+## meta_municipio: ano/rede
+   {'ano': 2023, 'rede': 'Municipal', 'n': 5352, 'sem_2030': 0, 'taxa_nula': 120}
+   {'ano': 2024, 'rede': 'Municipal', 'n': 5352, 'sem_2030': 0, 'taxa_nula': 0}
+
+## meta_brasil
+   {'ano': 2023, 'rede': 'Pública', 'taxa_alfabetizacao': 55.9, 'meta_alfabetizacao_2024': 59.9, 'meta_alfabetizacao_2025': 63.77, 'meta_alfabetizacao_2030': 80.0}
+   {'ano': 2024, 'rede': 'Pública', 'taxa_alfabetizacao': 59.2, 'meta_alfabetizacao_2024': 59.9, 'meta_alfabetizacao_2025': 63.77, 'meta_alfabetizacao_2030': 80.0}
+   {'ano': 2025, 'rede': 'Pública', 'taxa_alfabetizacao': 66.0, 'meta_alfabetizacao_2024': 60.0, 'meta_alfabetizacao_2025': 64.0, 'meta_alfabetizacao_2030': 80.0}
+
+## alunos.serie
+   {'ano': 2023, 'serie': '2', 'n': 1747439}
+   {'ano': 2024, 'serie': '2', 'n': 2120560}
+   {'ano': 2025, 'serie': '2', 'n': 2222792}
+
+## alunos.rede
+   {'ano': 2023, 'rede': '2', 'n': 155140}
+   {'ano': 2023, 'rede': '3', 'n': 1592299}
+   {'ano': 2024, 'rede': '2', 'n': 280258}
+   {'ano': 2024, 'rede': '3', 'n': 1840277}
+   {'ano': 2024, 'rede': '4', 'n': 25}
+   {'ano': 2025, 'rede': None, 'n': 628}
+   {'ano': 2025, 'rede': '2', 'n': 276123}
+   {'ano': 2025, 'rede': '3', 'n': 1946041}
+
+## alunos.presenca
+   {'ano': 2023, 'presenca': '0', 'n': 244381}
+   {'ano': 2023, 'presenca': '1', 'n': 1503058}
+   {'ano': 2024, 'presenca': '0', 'n': 267772}
+   {'ano': 2024, 'presenca': '1', 'n': 1852788}
+   {'ano': 2025, 'presenca': '0', 'n': 252871}
+   {'ano': 2025, 'presenca': '1', 'n': 1969921}
+
+## alunos.preenchimento_caderno
+   {'ano': 2023, 'preenchimento_caderno': '0', 'n': 244630}
+   {'ano': 2023, 'preenchimento_caderno': '1', 'n': 1502809}
+   {'ano': 2024, 'preenchimento_caderno': '0', 'n': 268708}
+   {'ano': 2024, 'preenchimento_caderno': '1', 'n': 1851852}
+   {'ano': 2025, 'preenchimento_caderno': '0', 'n': 256187}
+   {'ano': 2025, 'preenchimento_caderno': '1', 'n': 1966605}
+
+## alunos.alfabetizado
+   {'ano': 2023, 'alfabetizado': '0', 'n': 870012}
+   {'ano': 2023, 'alfabetizado': '1', 'n': 877427}
+   {'ano': 2024, 'alfabetizado': '0', 'n': 1013441}
+   {'ano': 2024, 'alfabetizado': '1', 'n': 1107119}
+   {'ano': 2025, 'alfabetizado': '0', 'n': 919754}
+   {'ano': 2025, 'alfabetizado': '1', 'n': 1303038}
+
+## alunos: nulos, zeros e corte 743
+   {'ano': 2023, 'n': 1747439, 'prof_nula': 244630, 'prof_zero': 0, 'peso_nulo': 244630, 'avaliados': 1502809, 'diverge_743': 0, 'chave_nula': 0}
+   {'ano': 2024, 'n': 2120560, 'prof_nula': 268708, 'prof_zero': 0, 'peso_nulo': 268708, 'avaliados': 1851852, 'diverge_743': 0, 'chave_nula': 0}
+   {'ano': 2025, 'n': 2222792, 'prof_nula': 256187, 'prof_zero': 0, 'peso_nulo': 256187, 'avaliados': 1966605, 'diverge_743': 0, 'chave_nula': 628}
+
+## alunos: chave repetida
+
+## duplicidade uf
+   {'grupos_repetidos': 0}
+
+## duplicidade municipio
+   {'grupos_repetidos': 0}
+
+## duplicidade meta_uf
+   {'grupos_repetidos': 0}
+
+## duplicidade meta_mun
+   {'grupos_repetidos': 0}
+
+## duplicidade diretorio
+   {'grupos_repetidos': 0}
+
+## municipios sem diretorio
+   {'n': 0}
+
+## alunos com chave nula
+   {'ano': 2025, 'mun_nulo': True, 'esc_nula': True, 'aluno_nulo': False, 'rede_nula': True, 'serie': '2', 'presenca': '1', 'alfabetizado': '1', 'n': 353}
+   {'ano': 2025, 'mun_nulo': True, 'esc_nula': True, 'aluno_nulo': False, 'rede_nula': True, 'serie': '2', 'presenca': '1', 'alfabetizado': '0', 'n': 157}
+   {'ano': 2025, 'mun_nulo': True, 'esc_nula': True, 'aluno_nulo': False, 'rede_nula': True, 'serie': '2', 'presenca': '0', 'alfabetizado': '0', 'n': 118}
+
+## alunos: textos estranhos na chave
+   {'mun': 0, 'esc': 0, 'aluno': 0}
+
+## UF: meta 'Pública' x indicador por código de rede (2025)
+   {'rede': '0', 'n': 1, 'iguais': 0, 'dif_media': 4.18}
+   {'rede': '2', 'n': 26, 'iguais': 1, 'dif_media': 7.384}
+   {'rede': '3', 'n': 26, 'iguais': 19, 'dif_media': 0.775}
+   {'rede': '5', 'n': 27, 'iguais': 26, 'dif_media': 0.373}
+
+## municipal: correspondência com metas
+   {'ano': 2023, 'n': 5448, 'pct_mesma_edicao': 97.32, 'pct_qualquer_edicao': 97.32}
+   {'ano': 2024, 'n': 5448, 'pct_mesma_edicao': 98.24, 'pct_qualquer_edicao': 98.24}
+   {'ano': 2025, 'n': 5500, 'pct_mesma_edicao': 0.0, 'pct_qualquer_edicao': 97.0}
+
+## municipios do indicador/metas fora do diretorio
+   {'indicador': 0, 'metas': 0}
