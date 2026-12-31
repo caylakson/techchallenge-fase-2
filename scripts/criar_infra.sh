@@ -14,7 +14,7 @@ source .env
 GCP_LOCATION="${GCP_LOCATION:-US}"
 
 echo "Ativando as APIs..."
-gcloud services enable bigquery.googleapis.com storage.googleapis.com \
+gcloud services enable bigquery.googleapis.com storage.googleapis.com pubsub.googleapis.com \
   --project="$GCP_PROJECT_ID"
 
 if gcloud storage buckets describe "gs://$GCS_BUCKET" > /dev/null 2>&1; then
@@ -28,7 +28,6 @@ else
     --public-access-prevention
 fi
 
-if gcloud pubsub topics describe avisos-metas --project="$GCP_PROJECT_ID" > /dev/null 2>&1; then
 # Tópico: onde os avisos são publicados
 if gcloud pubsub topics describe avisos-metas --project="$GCP_PROJECT_ID" > /dev/null 2>&1; then
   echo "Tópico já existe."
