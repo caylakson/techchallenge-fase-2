@@ -1,0 +1,52 @@
+
+## informativas (execução aprovada 20261227T012456Z)
+   {'regra': 'alfabetizado_diferente_do_corte_743', 'tabela': 'alunos', 'detalhe': None, 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'alunos', 'detalhe': 'alfabetizado', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'alunos', 'detalhe': 'peso_aluno', 'valor': 12.6336}
+   {'regra': 'percentual_de_nulos', 'tabela': 'alunos', 'detalhe': 'presente', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'alunos', 'detalhe': 'proficiencia', 'valor': 12.6336}
+   {'regra': 'percentual_de_nulos', 'tabela': 'alunos', 'detalhe': 'rede', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'indicador_municipio', 'detalhe': 'media_portugues', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'indicador_municipio', 'detalhe': 'percentual_participacao', 'valor': 70.9319}
+   {'regra': 'percentual_de_nulos', 'tabela': 'indicador_municipio', 'detalhe': 'taxa_alfabetizacao', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'indicador_uf', 'detalhe': 'media_portugues', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'indicador_uf', 'detalhe': 'percentual_participacao', 'valor': 66.25}
+   {'regra': 'percentual_de_nulos', 'tabela': 'indicador_uf', 'detalhe': 'taxa_alfabetizacao', 'valor': 0.0}
+   {'regra': 'percentual_de_nulos', 'tabela': 'metas', 'detalhe': 'meta_alfabetizacao', 'valor': 0.3469}
+   {'regra': 'percentual_de_nulos', 'tabela': 'metas', 'detalhe': 'taxa_alfabetizacao', 'valor': 1.1494}
+   {'regra': 'proficiencia_zero', 'tabela': 'alunos', 'detalhe': None, 'valor': 0.0}
+   {'regra': 'series_de_meta_que_mudaram_entre_edicoes', 'tabela': 'metas', 'detalhe': None, 'valor': 0.0}
+
+## joins e quarentena
+   {'regra': 'join_indicador_com_metas', 'tabela': 'indicador_municipio', 'valor': 97.52, 'limiar': 95.0, 'resultado': 'APROVADA'}
+   {'regra': 'join_indicador_com_metas', 'tabela': 'indicador_uf', 'valor': 100.0, 'limiar': 100.0, 'resultado': 'APROVADA'}
+   {'regra': 'join_municipio_no_diretorio', 'tabela': 'alunos', 'valor': 100.0, 'limiar': 100.0, 'resultado': 'APROVADA'}
+   {'regra': 'join_municipio_no_diretorio', 'tabela': 'indicador_municipio', 'valor': 100.0, 'limiar': 100.0, 'resultado': 'APROVADA'}
+   {'regra': 'join_municipio_no_diretorio', 'tabela': 'metas', 'valor': 100.0, 'limiar': 100.0, 'resultado': 'APROVADA'}
+   {'regra': 'join_uf_no_diretorio', 'tabela': 'indicador_uf', 'valor': 100.0, 'limiar': 100.0, 'resultado': 'APROVADA'}
+   {'regra': 'join_uf_no_diretorio', 'tabela': 'metas', 'valor': 100.0, 'limiar': 100.0, 'resultado': 'APROVADA'}
+   {'regra': 'percentual_em_quarentena', 'tabela': 'alunos_quarentena', 'valor': 0.01, 'limiar': 0.1, 'resultado': 'APROVADA'}
+
+## taxa recalculada menos oficial (p.p.): resumo
+   {'n': 27, 'media_abs': 0.005, 'maximo': 0.033, 'ate_meio_ponto': 27}
+
+## maiores diferenças
+   {'detalhe': 'MT/2025', 'pp': 0.033}
+   {'detalhe': 'RO/2025', 'pp': -0.026}
+   {'detalhe': 'ES/2025', 'pp': 0.009}
+   {'detalhe': 'SP/2025', 'pp': 0.005}
+   {'detalhe': 'PR/2025', 'pp': -0.005}
+   {'detalhe': 'MA/2025', 'pp': 0.005}
+
+## reprovadas (simulação)
+   {'execucao_id': '20261227T012746Z', 'regra': 'chave_unica_e_preenchida', 'tabela': 'indicador_uf', 'valor': 5.0, 'limiar': 0.0, 'resultado': 'REPROVADA'}
+   {'execucao_id': '20261227T012746Z', 'regra': 'linhas_preservadas', 'tabela': 'indicador_uf', 'valor': 5.0, 'limiar': 0.0, 'resultado': 'REPROVADA'}
+
+## execuções
+   {'execucao_id': '20261227T011757Z', 'camada': 'bronze', 'etapa': 'ingestao', 'status': 'SUCESSO', 'n': 8, 'duracao_s': 24.5, 'bytes': 428104617}
+   {'execucao_id': '20261227T011757Z', 'camada': 'bronze', 'etapa': 'validacao', 'status': 'COMPLETA', 'n': 1, 'duracao_s': 10.3, 'bytes': None}
+   {'execucao_id': '20261227T012456Z', 'camada': 'silver', 'etapa': 'publicacao', 'status': 'SUCESSO', 'n': 8, 'duracao_s': 12.4, 'bytes': None}
+   {'execucao_id': '20261227T012456Z', 'camada': 'silver', 'etapa': 'qualidade', 'status': 'SUCESSO', 'n': 1, 'duracao_s': 47.8, 'bytes': None}
+   {'execucao_id': '20261227T012456Z', 'camada': 'silver', 'etapa': 'transformacao', 'status': 'SUCESSO', 'n': 8, 'duracao_s': 26.3, 'bytes': 969061814}
+   {'execucao_id': '20261227T012746Z', 'camada': 'silver', 'etapa': 'qualidade', 'status': 'FALHA', 'n': 1, 'duracao_s': 45.3, 'bytes': None}
+   {'execucao_id': '20261227T012746Z', 'camada': 'silver', 'etapa': 'transformacao', 'status': 'SUCESSO', 'n': 8, 'duracao_s': 23.7, 'bytes': 969061814}

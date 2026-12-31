@@ -22,7 +22,6 @@ def montar_sql_dataset() -> str:
     )
 
 
-
 def montar_sql_tabela(tabela: str) -> str:
     """Devolve o SQL que cria (ou recria) a tabela externa de uma tabela da fonte."""
     # Pasta do bucket onde o ingest_batch.py grava essa tabela.
@@ -30,15 +29,16 @@ def montar_sql_tabela(tabela: str) -> str:
     prefixo = f"gs://{config.BUCKET}/{DATASET}/{tabela}"
     return (
         f"CREATE OR REPLACE EXTERNAL TABLE `{config.PROJECT_ID}.{DATASET}.{tabela}`\n"
-        "WITH PARTITION COLUMNS\n"
+        "WITH PARTITION COLUMNS (data_ingestao DATE, execucao STRING)\n"
         "OPTIONS (\n"
         "  format = 'PARQUET',\n"
         f"  uris = ['{prefixo}/*'],\n"
-        f"  hive_partition_uri_prefix = '{prefixo}'\n"
+        f"  hive_partition_uri_prefix = '{prefixo}',\n"
+        # Toda consulta precisa escolher a execução: evita somar cargas repetidas
+        "  require_hive_partition_filter = true\n"
         ")"
     )
 
-    
 
 def main() -> None:
     client = bigquery.Client(project=config.PROJECT_ID)

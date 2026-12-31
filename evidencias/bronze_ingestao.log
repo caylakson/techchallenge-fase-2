@@ -1,0 +1,11 @@
+[bronze] execução 20261227T011757Z
+[bronze] uf: 80 linhas na origem | 0.0 MB | job 61853eda-342a-491c-889e-0d84d9104f0d
+[bronze] municipio: 36,411 linhas na origem | 3.2 MB | job bdaa3ecc-09d1-4d67-9c2e-33697d0c8f8d
+[bronze] alunos: 6,090,791 linhas na origem | 423.4 MB | job 46bf33bd-ad66-4246-9799-63f2f8eb067b
+[bronze] meta_alfabetizacao_brasil: 3 linhas na origem | 0.0 MB | job 09351361-9a62-4c29-969c-fc615301666d
+[bronze] meta_alfabetizacao_uf: 81 linhas na origem | 0.0 MB | job b8268400-3d7f-4996-bf82-72daea715205
+[bronze] meta_alfabetizacao_municipio: 10,704 linhas na origem | 1.2 MB | job 881cd62a-88ea-4126-88dc-1aafb33227d9
+[bronze] dicionario: 27 linhas na origem | 0.0 MB | job b40ba637-c124-474c-b45f-844bc3072af0
+[bronze] diretorio_municipio: 5,571 linhas na origem | 0.3 MB | job 73a57d0a-04da-41bb-96b2-0e2199b88fa0
+[bronze] exportadas 8 tabelas, 428.1 MB lidos
+[bronze] próximo passo: python -m src.bronze.validar
