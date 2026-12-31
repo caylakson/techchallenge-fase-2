@@ -37,3 +37,6 @@ TABELAS_FONTE = [
     "meta_alfabetizacao_municipio",
     "dicionario",
 ]
+
+TOPICO_EVENTOS = "avisos-metas"
+ASSINATURA_EVENTOS = "avisos-metas-sub"

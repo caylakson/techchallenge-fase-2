@@ -21,4 +21,21 @@ else
     --public-access-prevention
 fi
 
+if gcloud pubsub topics describe avisos-metas --project="$GCP_PROJECT_ID" > /dev/null 2>&1; then
+# Tópico: onde os avisos são publicados
+if gcloud pubsub topics describe avisos-metas --project="$GCP_PROJECT_ID" > /dev/null 2>&1; then
+  echo "Tópico já existe."
+else
+  gcloud pubsub topics create avisos-metas --project="$GCP_PROJECT_ID"
+fi
+
+# Assinatura: a fila de onde o consumidor lê
+if gcloud pubsub subscriptions describe avisos-metas-sub --project="$GCP_PROJECT_ID" > /dev/null 2>&1; then
+  echo "Assinatura já existe."
+else
+  gcloud pubsub subscriptions create avisos-metas-sub \
+    --topic=avisos-metas \
+    --project="$GCP_PROJECT_ID"
+fi
+
 echo "Infraestrutura pronta."
